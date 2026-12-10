@@ -27,3 +27,7 @@ Connect the numbers from **1 to N** in strict ascending order while filling **ev
 ## Credits
 - **Icons:** Kenny [kenny.nl](https://kenney.nl)
 - **Sound Effects:** Pop sound effect.wav by CrazyBeatsINC -- https://freesound.org/s/566303/ -- License: Attribution 3.0 & universfield via Pixabay
+
+## Tech Stack
+- **Engine:** Unity 6.6
+- **Language:** C#
