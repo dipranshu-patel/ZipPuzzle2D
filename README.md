@@ -9,7 +9,7 @@ Connect the numbers from **1 to N** in strict ascending order while filling **ev
 
 ## Features
 
-- **100 Levels** scaling from 5x5 upto 7x7
+- **300 Levels** scaling from 5x5 upto 7x7
 - **Responsive Design** for Desktop and Mobile browser
 - **Auto-Rewind Hints**
 - **Persistent Browser Saves** across updates (`localStorage`)
